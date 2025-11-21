@@ -2,7 +2,7 @@ public class Main {
     public static void main(String[] args) {
         System.out.println("Hola mundo");
         System.out.println("println desde master blabla");
-        for (int i = 1; i <= 10; i++) {
+        for (int i = 1; i <= 20; i++) {
             System.out.println("i= " + i);
         }
         if (true) //nunca poner if true
